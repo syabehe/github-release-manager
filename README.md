@@ -4,7 +4,7 @@ Aplikasi Android untuk membuat repo dan mengelola GitHub Releases dari HP, tanpa
 
 ## Fitur
 
-- PIN 6 digit, pertanyaan dan jawaban keamanan, dan lockout setelah 3 kali salah.
+- PIN 6 digit, pertanyaan keamanan, dan lockout setelah 3 kali salah.
 - Multi-profil akun GitHub; token terenkripsi AES-256-GCM dengan kunci Android Keystore.
 - Tombol **Buat Token di GitHub** di form Tambah/Edit Profil (di bawah kolom token) dan di menu Informasi, langsung membuka halaman pembuatan token fine-grained GitHub di browser.
 - Daftar dan pencarian repo milik akun, lengkap dengan badge Public/Private.
